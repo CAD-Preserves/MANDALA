@@ -1,0 +1,52 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "MANDALA",
+  "updated_at_utc": "2026-12-07T04:05:04Z",
+  "entries": [
+    {
+      "year_start": -10000,
+      "year_end": -201,
+      "adm1_attested": false,
+      "adm2_attested": false,
+      "adm3_attested": false,
+      "status": "unattested_pre_state_archaeological_horizons",
+      "notes": "Prehistoric Southeast Asian archaeological complexes (Dong Son, Sa Huynh, Ban Chiang, Tabon); no formal subadministrative divisions existed."
+    },
+    {
+      "year_start": -200,
+      "year_end": 899,
+      "adm1_attested": true,
+      "adm2_attested": false,
+      "adm3_attested": false,
+      "status": "partial_early_state_l1_only",
+      "notes": "Classical and Han-Tang commanderies/regional polities attested in L1 (Jiaozhi, Jiuzhen, Rinan, Champa, Funan, Chenla, Pyu, Dvaravati, Hariphunchai, Srivijaya, Tarumanagara, Mataram, Kutai); ADM2 and ADM3 unattested in surviving epigraphy."
+    },
+    {
+      "year_start": 900,
+      "year_end": 1814,
+      "adm1_attested": true,
+      "adm2_attested": "partial_shan_and_malay_only",
+      "adm3_attested": false,
+      "status": "full_polity_l1_partial_l2",
+      "notes": "Full L1 provinces/principalities across Pagan, Dai Viet, Angkor, Ayutthaya, Majapahit, Mataram, Aceh, Brunei, Sulu, Spanish Philippines; ADM2 attested for Cis/Trans-Salween Shan Sawbwa states (1287+) and Malay/Perak districts (1782+); ADM3 unattested."
+    },
+    {
+      "year_start": 1815,
+      "year_end": 1944,
+      "adm1_attested": true,
+      "adm2_attested": true,
+      "adm3_attested": "dei_volkstelling_1900_1949",
+      "status": "colonial_adm123",
+      "notes": "L2 expands across Java Regencies (1815+), British Burma Districts (1872/1886+), Siam Changwats under Monthons (1909+ treaty borders), Vietnam Tinh (1862/1887+), DEI Outer Onderafdeelingen (1900+, excl. West New Guinea), Brunei Mukim (1906+), and Portuguese Timor Postos (1913+); modern KHM/LAO/PHL/THA post-1945 districts are NOT projected pre-independence. ADM3 covers DEI Volkstelling 425 Java Districten + 248 non-Papua Outer Onderafdeelingen (1900-1949, excl. West New Guinea)."
+    },
+    {
+      "year_start": 1945,
+      "year_end": 2026,
+      "adm1_attested": true,
+      "adm2_attested": true,
+      "adm3_attested": "complete_except_laos_brunei_singapore",
+      "status": "independence_and_modern_national_statistical_systems",
+      "notes": "Full ADM1/ADM2/ADM3 across Thailand (Amphoe 1945+, Tambon 1960+), Philippines (Municipalities/Cities ADM2 1946-1972 -> ADM3 1972+), Myanmar (330 Townships: Burma Proper 1948+, Shan/Kayah/Kachin 1959+, Naypyidaw 2006+), Cambodia (Srok 1953+, Khum), Laos (Muang 1953+), Vietnam (Huyen ADM3 1954-1976 -> ADM2 1976+; Xa/Phuong ADM3 1976+), Indonesia (Kecamatan, excl. West New Guinea which belongs to AUSTRAL), Malaysia (Mukim), Timor-Leste (Suco). Laos (Ban), Brunei (Kampong), and Singapore Planning Areas terminate at ADM2 due to unavailable/unattested polygonal ADM3."
+    }
+  ]
+}

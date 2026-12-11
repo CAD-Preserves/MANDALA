@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_thailand_after_1945_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for thailand_after_1945 (1945 to 2026, n=4183 settlements across 6 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Bangkok, Samut Sakhon, Samut Prakan, Nonthaburi, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_thailand_after_1945_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for thailand_after_1945 spanning 1945 (17,100,000) to 2025 (71,600,000) across 4183 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

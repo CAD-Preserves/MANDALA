@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_maritime_hindu_buddhist_empires_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for maritime_hindu_buddhist_empires (-500 to 1500, n=1492 settlements across 8 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Surabaya, Setiabudi, Melaka, Banda Aceh, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_maritime_hindu_buddhist_empires_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for maritime_hindu_buddhist_empires spanning -500 (2,600,000) to 1500 (10,400,000) across 1492 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

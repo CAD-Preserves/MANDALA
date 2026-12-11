@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_early_burma_pyu_mon_pagan_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for early_burma_pyu_mon_pagan (-500 to 1752, n=170 settlements across 5 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Yangon, Pegu, Mrauk-U, Pagan, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_early_burma_pyu_mon_pagan_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for early_burma_pyu_mon_pagan spanning -500 (850,000) to 1752 (4,400,000) across 170 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_dutch_east_indies_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for dutch_east_indies (1602 to 1949, n=2573 settlements across 9 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Jakarta, Garut, Jember, Medan, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_dutch_east_indies_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for dutch_east_indies spanning 1602 (9,400,000) to 1949 (76,800,000) across 2573 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

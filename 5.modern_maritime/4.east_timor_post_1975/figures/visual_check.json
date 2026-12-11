@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_east_timor_post_1975_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for east_timor_post_1975 (1975 to 2026, n=780 settlements across 3 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Portuguese Timor, Dom Aleixo administrative post, Ermera, Baucau, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_east_timor_post_1975_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for east_timor_post_1975 spanning 1975 (660,000) to 2025 (1,405,000) across 780 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

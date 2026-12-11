@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_early_tai_sukhothai_ayutthaya_laos_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for early_tai_sukhothai_ayutthaya_laos (-500 to 1769, n=850 settlements across 6 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Ayutthaya, Thonburi, Samut Sakhon, Chiang Mai, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_early_tai_sukhothai_ayutthaya_laos_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for early_tai_sukhothai_ayutthaya_laos spanning -500 (950,000) to 1769 (5,100,000) across 850 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

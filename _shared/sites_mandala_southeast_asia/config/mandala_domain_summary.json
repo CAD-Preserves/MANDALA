@@ -1,0 +1,22 @@
+{
+  "project": "MANDALA",
+  "pixel_count": 52604,
+  "area_km2": 4116183,
+  "excluded_adm1": [
+    [
+      "Indonesia",
+      "Papua"
+    ],
+    [
+      "Indonesia",
+      "Papua Barat"
+    ]
+  ],
+  "c14_baseline_unique_sites": 8,
+  "bounds_lon_lat": [
+    92.175,
+    -10.923,
+    134.888,
+    28.538
+  ]
+}

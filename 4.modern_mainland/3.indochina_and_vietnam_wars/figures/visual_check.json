@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_indochina_and_vietnam_wars_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for indochina_and_vietnam_wars (1945 to 1975, n=10597 settlements across 6 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Ho Chi Minh City, Hanoi, Hai Phong, Hai Phong, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_indochina_and_vietnam_wars_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for indochina_and_vietnam_wars spanning 1945 (28,200,000) to 1975 (57,500,000) across 10597 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

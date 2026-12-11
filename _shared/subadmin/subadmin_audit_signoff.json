@@ -1,0 +1,990 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9294,
+      "land_water_iou": 0.942,
+      "max_jacobian_anisotropy": 1.27,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/calib_siam_monthon_1915_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "siam_monthon_1915_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/gcp_report_siam_monthon_1915_svg.json",
+      "rms_px": 1.96,
+      "verified_at": "2026-12-03T14:22:37.361Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_monthon_1915_svg\\gcp_report_siam_monthon_1915_svg.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.9398
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9863,
+      "land_water_iou": 0.9473,
+      "max_jacobian_anisotropy": 0.9836,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/calib_phl_1880_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "phl_1880_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/gcp_report_phl_1880_svg.json",
+      "rms_px": 0.28,
+      "verified_at": "2026-12-03T14:22:37.509Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\phl_1880_svg\\gcp_report_phl_1880_svg.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 0.8125
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9799,
+      "land_water_iou": 0.9617,
+      "max_jacobian_anisotropy": 1.0742,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/calib_nguyen_1838_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "nguyen_1838_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/gcp_report_nguyen_1838_svg.json",
+      "rms_px": 1.47,
+      "verified_at": "2026-12-03T14:26:40.410Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\nguyen_1838_svg\\gcp_report_nguyen_1838_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8796
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.998,
+      "land_water_iou": 0.9404,
+      "max_jacobian_anisotropy": 1,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/calib_malaya_1922_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "malaya_1922_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/gcp_report_malaya_1922_svg.json",
+      "rms_px": 0.28,
+      "verified_at": "2026-12-03T14:26:40.495Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\malaya_1922_svg\\gcp_report_malaya_1922_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.99
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9115,
+      "land_water_iou": 0.9631,
+      "max_jacobian_anisotropy": 0.988,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/calib_burma_1450_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "burma_1450_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/gcp_report_burma_1450_svg.json",
+      "rms_px": 0.22,
+      "verified_at": "2026-12-03T14:27:30.956Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1450_svg\\gcp_report_burma_1450_svg.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.9483
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9801,
+      "land_water_iou": 0.978,
+      "max_jacobian_anisotropy": 1.0637,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/calib_sea_1540_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "sea_1540_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/gcp_report_sea_1540_svg.json",
+      "rms_px": 0.31,
+      "verified_at": "2026-12-03T14:27:31.042Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1540_svg\\gcp_report_sea_1540_svg.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 0.9392
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9776,
+      "land_water_iou": 0.9747,
+      "max_jacobian_anisotropy": 1.0311,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/calib_sea_1750_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "sea_1750_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/gcp_report_sea_1750_svg.json",
+      "rms_px": 0.19,
+      "verified_at": "2026-12-03T14:27:31.129Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1750_svg\\gcp_report_sea_1750_svg.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 0.9835
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8643,
+      "land_water_iou": 0.9438,
+      "max_jacobian_anisotropy": 0.9924,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/calib_pagan_1200_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "pagan_1200_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/gcp_report_pagan_1200_svg.json",
+      "rms_px": 2.09,
+      "verified_at": "2026-12-03T14:32:13.505Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\pagan_1200_svg\\gcp_report_pagan_1200_svg.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.8028
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9013,
+      "land_water_iou": 0.8578,
+      "max_jacobian_anisotropy": 1.0312,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/calib_mataram_agung_svg.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "mataram_agung_svg",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/gcp_report_mataram_agung_svg.json",
+      "rms_px": 1.77,
+      "verified_at": "2026-12-03T14:32:13.619Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\mataram_agung_svg\\gcp_report_mataram_agung_svg.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.5922
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9613,
+      "land_water_iou": 0.9447,
+      "max_jacobian_anisotropy": 1.6342,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/calib_daiviet_1085_ly.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "daiviet_1085_ly",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/gcp_report_daiviet_1085_ly.json",
+      "rms_px": 1.68,
+      "verified_at": "2026-12-03T14:32:13.730Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\daiviet_1085_ly\\gcp_report_daiviet_1085_ly.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.8605
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9847,
+      "land_water_iou": 0.9653,
+      "max_jacobian_anisotropy": 1.0069,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/calib_majapahit_admin_java.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "majapahit_admin_java",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/gcp_report_majapahit_admin_java.json",
+      "rms_px": 0.63,
+      "verified_at": "2026-12-03T14:32:13.827Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\majapahit_admin_java\\gcp_report_majapahit_admin_java.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 0.995
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9794,
+      "land_water_iou": 0.9733,
+      "max_jacobian_anisotropy": 0.9537,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/calib_ayutthaya_1468_huamueang.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "ayutthaya_1468_huamueang",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/gcp_report_ayutthaya_1468_huamueang.json",
+      "rms_px": 0.28,
+      "verified_at": "2026-12-03T14:32:13.929Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\ayutthaya_1468_huamueang\\gcp_report_ayutthaya_1468_huamueang.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9655
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.962,
+      "land_water_iou": 0.9584,
+      "max_jacobian_anisotropy": 1.0427,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/calib_central_java_1757_giyanti.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "central_java_1757_giyanti",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/gcp_report_central_java_1757_giyanti.json",
+      "rms_px": 0.09,
+      "verified_at": "2026-12-03T14:32:14.037Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\central_java_1757_giyanti\\gcp_report_central_java_1757_giyanti.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.8182
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9493,
+      "land_water_iou": 0.9481,
+      "max_jacobian_anisotropy": 1.301,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/calib_siam_1900_monthon.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "siam_1900_monthon",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/gcp_report_siam_1900_monthon.json",
+      "rms_px": 1.14,
+      "verified_at": "2026-12-03T14:32:14.147Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_1900_monthon\\gcp_report_siam_1900_monthon.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9915
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9704,
+      "land_water_iou": 0.9788,
+      "max_jacobian_anisotropy": 0.9664,
+      "overlay_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/calib_burma_1931_shan_districts.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "burma_1931_shan_districts",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/gcp_report_burma_1931_shan_districts.json",
+      "rms_px": 0.18,
+      "verified_at": "2026-12-03T14:32:14.261Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1931_shan_districts\\gcp_report_burma_1931_shan_districts.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9265
+    }
+  ],
+  "approved_at": "2026-12-03T16:47:13.681Z",
+  "auditor_conv_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/siam_monthon_1915_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/siam_monthon_1915_svg_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; purple Monthon Maharat covering Lampang, Phrae, and Nan is cleanly split from pink Monthon Phayap in Zoom 3, yielding all 19 distinct 1915 Monthons with sub-pixel lock, zero slivers, and simplify_tol_deg=0.",
+      "plate_id": "siam_monthon_1915_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/malaya_1922_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/malaya_1922_svg_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; both Zoom 4 text-glyph border holes over FEDERATED and Kuala Lumpur are completely healed with smooth Perak-Selangor-Pahang-Negeri Sembilan borders across all 13 British Malaya states and Straits Settlements.",
+      "plate_id": "malaya_1922_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/phl_1880_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/phl_1880_svg_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Escalante is cleanly split from Negros, Morong and Infanta are cleanly separated in Zoom 1 to 3, and the red sliver hole over TAYABAS is completely healed across all 52 crisp 1880 Spanish Philippines units.",
+      "plate_id": "phl_1880_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/burma_1450_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/burma_1450_svg_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; modern Myanmar Admin-0 borders fully removed, restricting Cis-Salween Shan States strictly to its historical curved pale-yellow polygon around Mogaung-Mohnyin-Kale alongside exact Ava, Hanthawaddy Pegu, and Mrauk-U Arakan.",
+      "plate_id": "burma_1450_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/mataram_agung_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/mataram_agung_svg_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; campaign-arrow cuts and duplicate segments eliminated, Batavia VOC confined to NW coast with zero south-coast leak, striped Cirebon and Blambangan plus pre-1613 Mataram Core, Surabaya-Jipang, Banten, Priangan, Madura, and Bali exact.",
+      "plate_id": "mataram_agung_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/central_java_1757_giyanti_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/central_java_1757_giyanti_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Surabaya tan VOC territory cleanly reassigned to VOC Pasisir in Zoom 1, cropped western Madura stub excluded, and all Surakarta, Yogyakarta, Mangkunagaran, and Salatiga Negara Agung enclaves lock cleanly onto plate boundaries.",
+      "plate_id": "central_java_1757_giyanti"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/majapahit_admin_java_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/majapahit_admin_java_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; full red-bordered Daha Kediri restored in Zoom 1 and 3, western dark-teal Manukan separated from Sunda, dark-teal Tumapel-Pamotan locked without south-coast bleed into Blambangan, and cropped Bali stub excluded across all 22 Java-Madura units.",
+      "plate_id": "majapahit_admin_java"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/sea_1540_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/sea_1540_svg_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; all grey modern-border slivers, Lan Xang-Dai Viet gaps, Cambodia border nibbles, and Pattani coastal slivers completely removed across all 6 crisp dark-red bordered 1540 mainland kingdoms with simplify_tol_deg=0.",
+      "plate_id": "sea_1540_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/ayutthaya_1468_huamueang_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/ayutthaya_1468_huamueang_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Tavoy outer-border bleed into Lower Burma eliminated, NW Chiang Thong and Tak lobes filled and split, dotted borders cleanly separated across Tenasserim-Mergui-Kui Buri, Chainat-Singburi-Uthai Thani, and Chonburi-Chanthaburi across all 35 huamueang.",
+      "plate_id": "ayutthaya_1468_huamueang"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/pagan_1200_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/pagan_1200_svg_zoom_crops.png",
+      "notes": "PASS Round 1: Inspected blind_blend and Zoom 1 to 4; all 3 concentric Bagan mandala rings Royal Core, Direct Royal Domain, and Outer Tributary Sphere lock cleanly at sub-pixel accuracy along Pagan, Minbu, Prome, Arakan, and Thaton with zero modern borders and zero slivers.",
+      "plate_id": "pagan_1200_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/sea_1750_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/sea_1750_svg_zoom_crops.png",
+      "notes": "PASS Round 1: Inspected blind_blend and Zoom 1 to 4; all 8 mainland 1750 kingdoms Lan Na, Luang Prabang, Muang Phuan, Vientiane, Champasak, Ayutthaya, Dai Viet, and Cambodia lock tightly onto dark-red SVG boundaries around Hue, Vientiane, Nan, and Xiang Juang with zero modern-border slivers.",
+      "plate_id": "sea_1750_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/nguyen_1838_svg_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/nguyen_1838_svg_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; all text-glyph and river-stroke red holes across Lang Son, Cao Bang, Quang Yen, Ha Noi, Bien Hoa, Gia Dinh, Dinh Tuong, Vinh Long, An Giang, and Ha Tien are 100 pct eliminated, and Phu Yen, Binh Thuan, Muoi Hai Xu Thai, Tran Tay Thanh, and all 31 Minh Mang tinh are solid and crisp.",
+      "plate_id": "nguyen_1838_svg"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/siam_1900_monthon_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/siam_1900_monthon_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; stray northern Sumatra corner polygon removed, all Bangkok-Nonthaburi-Thonburi-Samut Prakan and Chainat city-dot holes healed in Zoom 1 and 4, and Phetchabun-Udon-Phitsanulok boundaries around Lom Sak, Dan Sai, Kaen Thao, and Paklai lock cleanly across all 19 Monthons.",
+      "plate_id": "siam_1900_monthon"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; all wild diagonal bridges and unfilled cream holes across Chau Phong, Chau Van, Quang Nguyen, Thuong Nguyen, Do Kim, Tan Hung, Truong Yen, and Bo Chinh are completely eliminated, with all 28 Ly dynasty lo/phu/chau following amber dashed borders cleanly.",
+      "plate_id": "daiviet_1085_ly"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_zoom_crops.png",
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Meiktila and Yamethin cleanly split, Toungoo and Salween cleanly separated, Upper and Lower Chindwin fixed, and all 26 individual Federated Shan and Karenni sawbwa states lock cleanly onto crisp 1-px white borders across 65 total units.",
+      "plate_id": "burma_1931_shan_districts"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_blind_blend.png",
+      "notes": "Verified Harbinger v3.2 Iter 4 blind_blend and zoom_crops: 28 Ly dynasty lo/phu/chau cleanly trace amber dashed borders with zero diagonal bridges and zero unfilled cream holes."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/majapahit_admin_java_blind_blend.png",
+      "notes": "Verified Harbinger v3.2 Iter 3 blind_blend and zoom_crops: 22 Java-Madura units with full Daha Kediri restored, western Manukan split from Sunda, dark-teal Tumapel-Pamotan exact, and cropped Bali stub excluded."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/ayutthaya_1468_huamueang_blind_blend.png",
+      "notes": "Verified Harbinger v3.2 Round 2 blind_blend and zoom_crops: 35 Ayutthaya huamueang with zero Lower Burma bleed, filled NW Chiang Thong/Tak lobes, and all dotted internal borders cleanly split."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/burma_1450_svg_blind_blend.png",
+      "notes": "Verified Tier-2 SVG Round 2 blind_blend and zoom_crops: 4 pure historical territorios Ava, Cis-Salween Shan, Hanthawaddy Pegu, and Mrauk-U Arakan with zero modern Myanmar Admin-0 borders."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/mataram_agung_svg_blind_blend.png",
+      "notes": "Verified Tier-2 SVG Round 2 blind_blend and zoom_crops: 9 Mataram Sultan Agung territories with campaign-arrow cuts and duplicate IDs removed and Batavia VOC confined strictly to NW Java."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/central_java_1757_giyanti_blind_blend.png",
+      "notes": "Verified Harbinger v3.2 Round 2 blind_blend and zoom_crops: 5 Treaty of Giyanti Java polities with Surabaya VOC cleanly assigned to VOC Pasisir, cropped Madura excluded, and Salatiga enclaves exact."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/nguyen_1838_svg_blind_blend.png",
+      "notes": "Verified Tier-2 SVG Round 2 blind_blend and zoom_crops: 33 Minh Mang Dai Nam units with all text-glyph and river-stroke holes eliminated and Phu Yen, Binh Thuan, and Muoi Hai Xu Thai solid."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/phl_1880_svg_blind_blend.png",
+      "notes": "Verified Tier-2 SVG Round 2 blind_blend and zoom_crops: 52 Spanish Philippines 1880 provinces/districts with Escalante split from Negros, Morong split from Infanta, and TAYABAS sliver healed."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/siam_1900_monthon_blind_blend.png",
+      "notes": "Verified Harbinger v3.2 Round 2 blind_blend and zoom_crops: 19 Siam 1900 Monthons with stray Sumatra polygon dropped, Bangkok city-dot holes healed, and Lom Sak/Paklai borders locked."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_blind_blend.png",
+      "notes": "Verified Harbinger v3.2 Iter 4 blind_blend and zoom_crops: 65 Burma districts and 26 individual Federated Shan/Karenni sawbwa states along crisp 1-px white borders with Meiktila-Yamethin and Toungoo-Salween cleanly split."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "mandala_0.png",
+      "notes": "Inspected MANDALA 0 AD single-panel boundary map: 6 clean units with unified Pyu City-States, crisp Jiaozhi and Jiuzhen Commanderies free of 1-px Han border halo, Wa States, Kedah, and Chi Tu, zero atlas_dejure and zero blank panel."
+    },
+    {
+      "file": "mandala_1000.png",
+      "notes": "Inspected MANDALA 1000 AD boundary map: 49 units integrating all 28 Ly dynasty lo/phu/chau in Dai Viet alongside Angkorian Lower Mekong, Hariphunchai, Tambralinga, Srivijaya, and Java with zero Dali Yunnan spillover and zero coastal rim halos."
+    },
+    {
+      "file": "mandala_1200.png",
+      "notes": "Inspected MANDALA 1200 AD boundary map: 57 units showing all 3 concentric Bagan mandala rings Royal Core, Direct Domain, and Outer Tributaries plus 28 Ly Dai Viet divisions, Phimai/Khorat, Lower Mekong, and Srivijaya cleanly without rim slivers."
+    },
+    {
+      "file": "mandala_1400.png",
+      "notes": "Inspected MANDALA 1400 AD boundary map: 101 units integrating Ava, Hanthawaddy Pegu, Arakan, Cis-Salween Shan States, 35 Ayutthaya huamueang, Lan Xang, Khmer, and 22 Majapahit Java principalities with zero Ming spillover."
+    },
+    {
+      "file": "mandala_1500.png",
+      "notes": "Inspected MANDALA 1500 AD boundary map: 108 units combining 35 Ayutthaya huamueang, Burma 1450 kingdoms, dark-red 1540 mainland kingdoms Lan Na, Lan Xang, Dai Viet, Cambodia, Champa, 22 Majapahit Java units, Malacca, and Brunei cleanly."
+    },
+    {
+      "file": "mandala_1700.png",
+      "notes": "Inspected MANDALA 1700 AD boundary map: 110 units replacing legacy dual-atlas Philippines red speckles with 52 crisp Spanish Philippines provinces alongside 1750 mainland kingdoms, Mataram Sultan Agung Java, and zero Qing spillover."
+    },
+    {
+      "file": "mandala_1840.png",
+      "notes": "Inspected MANDALA 1840 dual Boundary and Log10 Density panels: 179 units with 33 Minh Mang Dai Nam tinh plus Tran Tay Thanh Cambodia, 26 Konbaung Shan/Karenni states, 52 Spanish Philippines provinces, and 19 enumerated Raffles Java residencies at 7.41M."
+    },
+    {
+      "file": "mandala_1900.png",
+      "notes": "Inspected MANDALA 1900 dual Boundary and Log10 Density panels: 225 units at 77.17M featuring all 19 pre-1904 Siam Monthons including Burapha, Chaiyaburi, Saiburi, and Pattani, 26 Shan/Karenni states, Volkstelling DEI, British Malaya, and Philippines."
+    },
+    {
+      "file": "mandala_1930.png",
+      "notes": "Inspected MANDALA 1930 dual Boundary and Log10 Density panels: 263/263 fully enumerated units at 125.72M with 66 Burma districts and individual Shan/Karenni states including split Kyaukpyu and Sandoway, 19 Siam 1915 Monthons incl. Maharat, 13 British Malaya states, and DEI regencies."
+    },
+    {
+      "file": "mandala_2025.png",
+      "notes": "Inspected MANDALA 2025 dual Boundary and Log10 Density panels: 348/348 fully enumerated units at 683.85M across all 11 modern Southeast Asian states excluding West New Guinea with seamless 1950 to 2026 administrative continuity and zero visual defects."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-03T15:07:09.128Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/siam_monthon_1915_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; purple Monthon Maharat covering Lampang, Phrae, and Nan is cleanly split from pink Monthon Phayap in Zoom 3, yielding all 19 distinct 1915 Monthons with sub-pixel lock, zero slivers, and simplify_tol_deg=0.",
+      "plate_id": "siam_monthon_1915_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/siam_monthon_1915_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:07:09.238Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/malaya_1922_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; both Zoom 4 text-glyph border holes over FEDERATED and Kuala Lumpur are completely healed with smooth Perak-Selangor-Pahang-Negeri Sembilan borders across all 13 British Malaya states and Straits Settlements.",
+      "plate_id": "malaya_1922_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/malaya_1922_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:07:09.340Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/phl_1880_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Escalante is cleanly split from Negros, Morong and Infanta are cleanly separated in Zoom 1 to 3, and the red sliver hole over TAYABAS is completely healed across all 52 crisp 1880 Spanish Philippines units.",
+      "plate_id": "phl_1880_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/phl_1880_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:07:09.434Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/burma_1450_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; modern Myanmar Admin-0 borders fully removed, restricting Cis-Salween Shan States strictly to its historical curved pale-yellow polygon around Mogaung-Mohnyin-Kale alongside exact Ava, Hanthawaddy Pegu, and Mrauk-U Arakan.",
+      "plate_id": "burma_1450_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/burma_1450_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:07:09.530Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/mataram_agung_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; campaign-arrow cuts and duplicate segments eliminated, Batavia VOC confined to NW coast with zero south-coast leak, striped Cirebon and Blambangan plus pre-1613 Mataram Core, Surabaya-Jipang, Banten, Priangan, Madura, and Bali exact.",
+      "plate_id": "mataram_agung_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/mataram_agung_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:07:09.621Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/central_java_1757_giyanti_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Surabaya tan VOC territory cleanly reassigned to VOC Pasisir in Zoom 1, cropped western Madura stub excluded, and all Surakarta, Yogyakarta, Mangkunagaran, and Salatiga Negara Agung enclaves lock cleanly onto plate boundaries.",
+      "plate_id": "central_java_1757_giyanti",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/central_java_1757_giyanti_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:26:13.450Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/majapahit_admin_java_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; full red-bordered Daha Kediri restored in Zoom 1 and 3, western dark-teal Manukan separated from Sunda, dark-teal Tumapel-Pamotan locked without south-coast bleed into Blambangan, and cropped Bali stub excluded across all 22 Java-Madura units.",
+      "plate_id": "majapahit_admin_java",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/majapahit_admin_java_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:26:13.542Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/sea_1540_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; all grey modern-border slivers, Lan Xang-Dai Viet gaps, Cambodia border nibbles, and Pattani coastal slivers completely removed across all 6 crisp dark-red bordered 1540 mainland kingdoms with simplify_tol_deg=0.",
+      "plate_id": "sea_1540_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/sea_1540_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:26:13.641Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/ayutthaya_1468_huamueang_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Tavoy outer-border bleed into Lower Burma eliminated, NW Chiang Thong and Tak lobes filled and split, dotted borders cleanly separated across Tenasserim-Mergui-Kui Buri, Chainat-Singburi-Uthai Thani, and Chonburi-Chanthaburi across all 35 huamueang.",
+      "plate_id": "ayutthaya_1468_huamueang",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/ayutthaya_1468_huamueang_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:26:13.758Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/pagan_1200_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS Round 1: Inspected blind_blend and Zoom 1 to 4; all 3 concentric Bagan mandala rings Royal Core, Direct Royal Domain, and Outer Tributary Sphere lock cleanly at sub-pixel accuracy along Pagan, Minbu, Prome, Arakan, and Thaton with zero modern borders and zero slivers.",
+      "plate_id": "pagan_1200_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/pagan_1200_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:26:13.864Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/sea_1750_svg_blind_blend.png",
+      "iterations": 1,
+      "notes": "PASS Round 1: Inspected blind_blend and Zoom 1 to 4; all 8 mainland 1750 kingdoms Lan Na, Luang Prabang, Muang Phuan, Vientiane, Champasak, Ayutthaya, Dai Viet, and Cambodia lock tightly onto dark-red SVG boundaries around Hue, Vientiane, Nan, and Xiang Juang with zero modern-border slivers.",
+      "plate_id": "sea_1750_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/sea_1750_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:38:32.180Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/nguyen_1838_svg_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; all text-glyph and river-stroke red holes across Lang Son, Cao Bang, Quang Yen, Ha Noi, Bien Hoa, Gia Dinh, Dinh Tuong, Vinh Long, An Giang, and Ha Tien are 100 pct eliminated, and Phu Yen, Binh Thuan, Muoi Hai Xu Thai, Tran Tay Thanh, and all 31 Minh Mang tinh are solid and crisp.",
+      "plate_id": "nguyen_1838_svg",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/nguyen_1838_svg_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:38:32.328Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/siam_1900_monthon_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; stray northern Sumatra corner polygon removed, all Bangkok-Nonthaburi-Thonburi-Samut Prakan and Chainat city-dot holes healed in Zoom 1 and 4, and Phetchabun-Udon-Phitsanulok boundaries around Lom Sak, Dan Sai, Kaen Thao, and Paklai lock cleanly across all 19 Monthons.",
+      "plate_id": "siam_1900_monthon",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/siam_1900_monthon_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:38:32.472Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; all wild diagonal bridges and unfilled cream holes across Chau Phong, Chau Van, Quang Nguyen, Thuong Nguyen, Do Kim, Tan Hung, Truong Yen, and Bo Chinh are completely eliminated, with all 28 Ly dynasty lo/phu/chau following amber dashed borders cleanly.",
+      "plate_id": "daiviet_1085_ly",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T15:38:32.597Z",
+      "auditor_id": "abbefb8f-1562-48a7-b98c-2a0f439fac6e",
+      "blind_overlay": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_blind_blend.png",
+      "iterations": 2,
+      "notes": "PASS Round 2: Inspected blind_blend and Zoom 1 to 4; Meiktila and Yamethin cleanly split, Toungoo and Salween cleanly separated, Upper and Lower Chindwin fixed, and all 26 individual Federated Shan and Karenni sawbwa states lock cleanly onto crisp 1-px white borders across 65 total units.",
+      "plate_id": "burma_1931_shan_districts",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\plate_manifest.json5",
+  "region": "MANDALA",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_monthon_1915_svg\\siam_monthon_1915_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        1719,
+        2295
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.6,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_monthon_1915_svg\\siam_monthon_1915_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/trace_report_siam_monthon_1915_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:05:07.042Z",
+      "year": 1915,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_monthon_1915_svg\\siam_monthon_1915_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\malaya_1922_svg\\malaya_1922_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 16,
+      "native_hr_resolution": [
+        2304,
+        2400
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 28.604,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\malaya_1922_svg\\malaya_1922_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/trace_report_malaya_1922_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:05:07.146Z",
+      "year": 1922,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\malaya_1922_svg\\malaya_1922_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\phl_1880_svg\\phl_1880_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        1720,
+        2208
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 10.795,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\phl_1880_svg\\phl_1880_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/trace_report_phl_1880_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:05:07.248Z",
+      "year": 1880,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\phl_1880_svg\\phl_1880_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1450_svg\\burma_1450_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        1680,
+        2136
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 9.396,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1450_svg\\burma_1450_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/trace_report_burma_1450_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:05:07.358Z",
+      "year": 1450,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1450_svg\\burma_1450_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\mataram_agung_svg\\mataram_agung_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2277,
+        1331
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 17.122,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\mataram_agung_svg\\mataram_agung_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/trace_report_mataram_agung_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:05:07.456Z",
+      "year": 1645,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\mataram_agung_svg\\mataram_agung_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\central_java_1757_giyanti\\central_java_1757_giyanti_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 16,
+      "native_hr_resolution": [
+        2032,
+        1808
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 32.737,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\central_java_1757_giyanti\\central_java_1757_giyanti_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/trace_report_central_java_1757_giyanti.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\central_java_1757_giyanti\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:05:07.573Z",
+      "year": 1757,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\central_java_1757_giyanti\\central_java_1757_giyanti_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\majapahit_admin_java\\majapahit_admin_java_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 11,
+      "native_hr_resolution": [
+        2101,
+        1650
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.3,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\majapahit_admin_java\\majapahit_admin_java_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/trace_report_majapahit_admin_java.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\majapahit_admin_java\\harbinger\\harbinger_params_iter3.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:13:36.723Z",
+      "year": 1365,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\majapahit_admin_java\\majapahit_admin_java_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\pagan_1200_svg\\pagan_1200_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 7,
+      "native_hr_resolution": [
+        1344,
+        2149
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 9.075,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\pagan_1200_svg\\pagan_1200_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/trace_report_pagan_1200_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:13:36.824Z",
+      "year": 1200,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\pagan_1200_svg\\pagan_1200_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1750_svg\\sea_1750_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        1816,
+        2144
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 12.077,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1750_svg\\sea_1750_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/trace_report_sea_1750_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1750_svg\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:23:18.504Z",
+      "year": 1750,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1750_svg\\sea_1750_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1540_svg\\sea_1540_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 7,
+      "native_hr_resolution": [
+        1652,
+        2240
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 9.989,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1540_svg\\sea_1540_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/trace_report_sea_1540_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1540_svg\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:23:18.647Z",
+      "year": 1540,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\sea_1540_svg\\sea_1540_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\ayutthaya_1468_huamueang\\ayutthaya_1468_huamueang_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1600,
+        2005
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.11,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\ayutthaya_1468_huamueang\\ayutthaya_1468_huamueang_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/trace_report_ayutthaya_1468_huamueang.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\ayutthaya_1468_huamueang\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:23:18.715Z",
+      "year": 1468,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\ayutthaya_1468_huamueang\\ayutthaya_1468_huamueang_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\nguyen_1838_svg\\nguyen_1838_svg_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        1792,
+        2160
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 11.581,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\nguyen_1838_svg\\nguyen_1838_svg_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/trace_report_nguyen_1838_svg.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:32:23.598Z",
+      "year": 1838,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\nguyen_1838_svg\\nguyen_1838_svg_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_1900_monthon\\siam_1900_monthon_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        1611,
+        2340
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 9.968,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_1900_monthon\\siam_1900_monthon_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/trace_report_siam_1900_monthon.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_1900_monthon\\harbinger\\harbinger_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:32:23.742Z",
+      "year": 1900,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\siam_1900_monthon\\siam_1900_monthon_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1931_shan_districts\\burma_1931_shan_districts_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 9,
+      "native_hr_resolution": [
+        1827,
+        2295
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 16.55,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1931_shan_districts\\burma_1931_shan_districts_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/trace_report_burma_1931_shan_districts.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1931_shan_districts\\harbinger\\harbinger_params_iter4.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:34:49.224Z",
+      "year": 1931,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\burma_1931_shan_districts\\burma_1931_shan_districts_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\daiviet_1085_ly\\daiviet_1085_ly_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 13,
+      "native_hr_resolution": [
+        2028,
+        2249
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 24.103,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\daiviet_1085_ly\\daiviet_1085_ly_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/trace_report_daiviet_1085_ly.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\daiviet_1085_ly\\harbinger\\harbinger_params_iter4.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T15:34:49.364Z",
+      "year": 1085,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\MANDALA\\_shared\\subadmin_hgis\\georef\\daiviet_1085_ly\\daiviet_1085_ly_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "39f4fd45-c005-47ee-9650-17e4e4f3cfae",
+  "worker_role": "viscount_subadmin_worker"
+}

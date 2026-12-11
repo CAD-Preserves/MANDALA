@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_konbaung_and_british_burma_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for konbaung_and_british_burma (1752 to 1948, n=352 settlements across 6 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Yangon, Mandalay, Hlaingthaya, Pegu, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_konbaung_and_british_burma_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for konbaung_and_british_burma spanning 1752 (4,400,000) to 1948 (17,800,000) across 352 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

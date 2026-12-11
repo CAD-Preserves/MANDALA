@@ -1,0 +1,38 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_mandala_macro_zones.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected via read_file: crisp Lambert Azimuthal Equal-Area map of all eleven MANDALA states (4,12M km²) strictly excluding Papua and Papua Barat, with smooth vector coastlines, blue river centerlines, eight cleanly boxed capital callouts without overlap, and a balanced four-column bottom legend."
+    },
+    {
+      "file": "fig2_mandala_kriging_diagnostics.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected via read_file: clean 4-panel kriging synthesis showing 744 Asia-Australasia HydroBASINS catchments (A), Matérn nu=3/2 semivariogram with European decimal ticks (B), classical 950-1300AD Angkor-Pagan-Kediri intensity (C) and 1600AD Age of Commerce dasymetric surface (D) with zero colorbar clipping."
+    },
+    {
+      "file": "fig3_mandala_long_run_trajectories.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected via read_file: side-by-side log-scale pre-modern benchmark trajectory comparing MANDALA against McEvedy and Jones (10000BC-1850AD, Panel A) and five-series stacked area modern expansion reaching ~700M by 2025 (Panel B) with crisp semantic M ticks and non-overlapping legends."
+    },
+    {
+      "file": "fig4_mandala_urban_hierarchy.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected via read_file after scrubbing non-settlement Wikidata dioceses and provinces: Panel A shows Zipf urban rank-size fit (alpha=1,01, R2=0,97, n=24.477 settlements) with plain semantic log ticks; Panel B displays top 12 agglomerations (Ho Chi Minh City 14,56M, Jakarta 11,14M, Hanoi 8,72M, Yangon 7M, Singapore 6,14M) with zero label collision."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

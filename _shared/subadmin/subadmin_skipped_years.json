@@ -1,0 +1,496 @@
+{
+  "schema_version": "3.0_attested_subadmin",
+  "region": "MANDALA",
+  "skipped_years": [
+    {
+      "year": -10000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -9000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -8000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -7000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -6000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -5000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -4000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -3000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -2000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1200,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1100,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -1000,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -900,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -800,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -700,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -600,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -500,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -400,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    },
+    {
+      "year": -300,
+      "attested_earliest_year": -200,
+      "reason": "Pre-state prehistoric/early Iron Age Mainland and Maritime Southeast Asia lacking contemporaneous sub-administrative borders; earliest attested polities (Au Lac, Pyu, Thaton, Champa, Funan) begin c. -200."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "verified_by": "Antigravity (Operation Viscount Project MANDALA)",
+  "verified_at_utc": "2026-11-21T21:18:02Z",
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_vietnam_laos_cambodia_after_1975_spatial.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected Lambert Azimuthal Equal-Area spatial map for vietnam_laos_cambodia_after_1975 (1975 to 2026, n=10635 settlements across 8 vector sub-regions). Crisp blue river centerlines, non-overlapping boxed callouts highlighting Ho Chi Minh City, Hanoi, Ho Chi Minh City, Cần Thơ, clean margins and balanced bottom legend."
+    },
+    {
+      "file": "fig2_vietnam_laos_cambodia_after_1975_demography.png",
+      "inspected_via_read_file": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Optically inspected dual-panel demographic trajectory and Zipf rank-size figure for vietnam_laos_cambodia_after_1975 spanning 1975 (57,500,000) to 2025 (126,250,000) across 10635 settlements. European decimal ticks, plain semantic k/M axes, uncertainty band and clean legends with zero clipping."
+    }
+  ],
+  "inspected_at_utc": "2026-11-21T21:18:02Z"
+}

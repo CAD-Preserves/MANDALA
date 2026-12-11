@@ -1,0 +1,196 @@
+{
+  "approved_at": "2026-12-07T04:55:01.301Z",
+  "auditor_conv_id": "5b2e1017-2e1f-453f-968f-33bdc2ee92dd",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "mandala_sea_premodern_svg_l1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/pagan_1200_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/pagan_1200_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/burma_1450_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/burma_1450_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/sea_1540_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/sea_1540_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/mataram_agung_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/mataram_agung_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/sea_1750_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/sea_1750_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/nguyen_1838_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/nguyen_1838_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/phl_1880_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/phl_1880_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/siam_monthon_1915_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/siam_monthon_1915_svg_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/malaya_1922_svg_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/malaya_1922_svg_zoom_crops.png"
+      ],
+      "recorded_at": "2026-12-07T04:11:02.626Z",
+      "source": "Pre-modern & colonial Southeast Asia traced SVG plates (Pagan 1200, Ava/Hanthawaddy 1450, SEA 1540/1750, Mataram, Nguyen 1838, PHL 1880, Siam 1915, Malaya 1922)",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "mandala_sea_raster_traced_l1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/majapahit_admin_java_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/majapahit_admin_java_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/ayutthaya_1468_huamueang_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/ayutthaya_1468_huamueang_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/central_java_1757_giyanti_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/central_java_1757_giyanti_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/siam_1900_monthon_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/siam_1900_monthon_zoom_crops.png"
+      ],
+      "recorded_at": "2026-12-07T04:11:02.780Z",
+      "source": "Pre-modern & colonial raster-traced Southeast Asia plates (Dai Viet 1085, Majapahit, Ayutthaya 1468, Central Java 1757, Siam Monthon 1900)",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "mandala_sea_adm1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1940.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1960.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1990.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1960.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:11:02.929Z",
+      "source": "MANDALA ADM1 unified HGIS (OHM/GADM/DEI Volkstelling/NSO/PSA/DOP/DOSM/GSO; pre-split KHM/LAO/PHL provinces pre-independence)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "mandala_burma_shan_1931_l2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_blind_blend.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_zoom_crops.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1930.png"
+      ],
+      "recorded_at": "2026-12-07T04:11:03.139Z",
+      "source": "Census of India 1931 Burma Vol XI Shan States & Districts plate",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "mandala_sea_adm2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1500.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1940.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1960.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1990.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_2024.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1940.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1960.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:11:03.297Z",
+      "source": "MANDALA ADM2 unified HGIS (Siam Changwats 1909+/Amphoes 1945+, Afdeelingen/Regentschappen/Kabupaten, Burma 1931, PHL/KHM/LAO post-independence)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "mandala_sea_adm3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/MANDALA_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/MANDALA_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/MANDALA_adm3_1940.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/MANDALA_adm3_1960.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/MANDALA_adm3_1990.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/MANDALA_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/MANDALA_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/qa_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/qa_adm3_1940.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T04:11:03.469Z",
+      "source": "MANDALA ADM3 unified HGIS (DEI Volkstelling 1930 excl. West New Guinea, MMR 1948+/1959+/2006+, THA Tambon 1960+, VNM 1954+/1976+, PHL 1972+, IDN/KHM/MYS/TLS)",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "MANDALA",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 approved: West New Guinea removed from MANDALA ADM3, anachronistic pre-1945/pre-1959 modern GADM/geoBoundaries grids removed across ADM1/2/3, Goa/Ternate DEI Volkstelling 1930 enumeration scoping fixed, and all 6 layers plus QA plots/gatekeepers passed."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T04:26:37.440Z",
+      "auditor_id": "5b2e1017-2e1f-453f-968f-33bdc2ee92dd",
+      "layer_id": "mandala_sea_premodern_svg_l1",
+      "notes": "All 9 premodern and colonial SEA SVG plates align cleanly with coastlines and show genuine historical divisions across blind_blend and zoom_crops.",
+      "png": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/pagan_1200_svg_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:26:37.539Z",
+      "auditor_id": "5b2e1017-2e1f-453f-968f-33bdc2ee92dd",
+      "layer_id": "mandala_sea_raster_traced_l1",
+      "notes": "All 5 raster-traced plates (Dai Viet 1085, Majapahit, Ayutthaya 1468, Central Java 1757, Siam 1900) show crisp coastline alignment and divisions.",
+      "png": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/daiviet_1085_ly_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:26:37.634Z",
+      "auditor_id": "5b2e1017-2e1f-453f-968f-33bdc2ee92dd",
+      "layer_id": "mandala_burma_shan_1931_l2",
+      "notes": "Census of India 1931 Burma districts and Federated Shan States plate aligns cleanly with internal district borders and labels.",
+      "png": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/burma_1931_shan_districts_blind_blend.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:26:58.615Z",
+      "auditor_id": "5b2e1017-2e1f-453f-968f-33bdc2ee92dd",
+      "layer_id": "mandala_sea_adm1",
+      "notes": "Round 2 ADM1 1930 uses merged historical pre-split KHM, LAO, and PHL provinces (172 divisions, 114 enumerated) and modern 2024 GADM/BPS/GSO provinces (286 divisions) post-independence.",
+      "png": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm1/MANDALA_adm1_1930.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:26:58.703Z",
+      "auditor_id": "5b2e1017-2e1f-453f-968f-33bdc2ee92dd",
+      "layer_id": "mandala_sea_adm2",
+      "notes": "Round 2 ADM2 1930 removes anachronistic modern KHM/LAO/PHL grids, retaining Siam 1909+ Changwats, Burma 1931 districts/Shan States, DEI Afdeelingen, and Malaya districts (661 raster units, 467 enumerated).",
+      "png": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm2/MANDALA_adm2_1930.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T04:26:58.793Z",
+      "auditor_id": "5b2e1017-2e1f-453f-968f-33bdc2ee92dd",
+      "layer_id": "mandala_sea_adm3",
+      "notes": "Round 2 ADM3 removes all West New Guinea leakage, omits THA/MMR ADM3 pre-1948/1960 (1930/1940 show 669 Volkstelling 1930 DEI units, pop 60,645,693), and fixes Goa/Ternate DEI enumeration source.",
+      "png": "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/qa_visuals/adm3/qa_adm3_1930.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "d76cd8dd-77c5-4972-9495-4f74a2f644a0"
+}

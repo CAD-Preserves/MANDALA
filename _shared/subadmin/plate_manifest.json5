@@ -1,0 +1,253 @@
+{
+  // Operation Viscount Protocol 8.0_harbinger_vlm — Project MANDALA Curated 3-Tier Sub-Administrative Plate Manifest
+  // Strict Precedence: Tier 1 (hgis_vector) -> Tier 2 (svg_vector) -> Tier 3 (raster_traced, last resort only)
+  // Regional Scope: Mainland & Maritime Southeast Asia (MMR, THA, LAO, KHM, VNM, MYS, SGP, BRN, IDN excl. West New Guinea, TLS, PHL; zero Ming/Qing spillover into JADE)
+  schema_version: "8.0_harbinger_vlm",
+  version: "1.0",
+  region: "MANDALA",
+  tier_precedence_policy: "hgis_vector -> svg_vector -> raster_traced (Harbinger v3.2 last resort)",
+  plates: [
+    // =========================================================================
+    // TIER 1: Primary Academic HGIS & OpenHistoricalMap Vector Datasets
+    // =========================================================================
+    {
+      plate_id: "ohm_mandala_admin_vectors",
+      acquisition_tier: "hgis_vector",
+      era: "200..2026",
+      years_covered: "200..2026 (Sukhothai/Ayutthaya/Lan Na/Isan mueang, Dai Viet Trinh-Nguyen/Tay Son/Ha Tien/Thuan Thanh, Straits Settlements/Penang/Province Wellesley/Dindings, Bengkoelen, Tidore, Banjar, Manila)",
+      title: "OpenHistoricalMap Southeast Asia Multi-Era Administrative Vector Archive (1,002 Polygonised Admin-2..6 Relations)",
+      source_file: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/ohm_cache/ohm_mandala_polygons.geojson",
+      tier_justification: "Tier 1 OpenHistoricalMap vector archive for Southeast Asia supplying contemporaneous pre-modern and colonial polygons across Mainland and Maritime Southeast Asia, strictly clipped to the MANDALA domain mask and stripped of non-MANDALA Chinese/Australian/Indian entities."
+    },
+    {
+      plate_id: "volkstelling_1930_dei",
+      acquisition_tier: "hgis_vector",
+      era: "1815..1940",
+      years_covered: "1815..1940 (Raffles 1815 Java 19 Residencies 1815..1860; Dutch East Indies Volkstelling 1930 87 Java/Madura Regencies & 18 Outer Island Gewesten excl. West New Guinea 1870..1940)",
+      title: "Volkstelling 1930 Dutch East Indies Historical GIS Shapefile (monirbounadi/volkstelling1930)",
+      source_file: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/vt1930_map1930.shp",
+      tier_justification: "Tier 1 academic HGIS shapefile of the 1930 Dutch East Indies Volkstelling census covering every Java/Madura regency and every Outer Island residency (gewest) west of New Guinea, also supplying exact regency dissolution for the 1815 Raffles History of Java residencies."
+    },
+    {
+      plate_id: "mandala_modern_census_hgis",
+      acquisition_tier: "hgis_vector",
+      era: "1870..2026",
+      years_covered: "1870..2026 (All 11 MANDALA countries: MMR, THA, LAO, KHM, VNM, MYS, SGP, BRN, IDN excl. WNG, TLS, PHL)",
+      title: "geoBoundaries ADM1/ADM2/ADM3 & Natural Earth 10m Southeast Asia Census Boundary Archive",
+      source_file: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/geoboundaries/gb_IDN_ADM1.geojson",
+      tier_justification: "Tier 1 peer-reviewed census vector archive (geoBoundaries ADM1/ADM2/ADM3 + NE 10m Admin-1) reconstructing era-accurate post-1945 splits (Vietnam 1976-2026 incl. Ha Tay pre-2008, Indonesia 1950-2026 incl. Timor Timur 1976-1998, Philippines 1946-2026 incl. Maguindanao 2023 split, Thailand 1940-2026, Myanmar Naypyidaw 2006+, Cambodia Tbong Khmum 2014+, Laos Xaisomboun 2014+, Malaysia KL/Labuan/Putrajaya, Timor-Leste Atauro 2022+) paired with official national censuses."
+    },
+    {
+      plate_id: "atlas_defacto_outer_fallback",
+      acquisition_tier: "hgis_vector",
+      era: "-200..1860",
+      years_covered: "-200..1860 (strictly z=1 outer polity fallback only; 100% of atlas_dejure purged)",
+      title: "SVEA atlas_defacto Southeast Asia Outer Polity Fallback Pool (z=1 Only)",
+      source_file: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/parsed/atlas_mandala_cache.pkl",
+      tier_justification: "Tier 1 outer polity fallback strictly limited to z=1 beneath Tier 1 OHM, Tier 2 Wikimedia SVGs, and Tier 3 Harbinger v3.2 traced plates, with all 36 legacy atlas_dejure dual-atlas layers purged, northern Ming/Qing/Chinese/Indian spillovers stripped, and horizontal Pyu slicing superseded."
+    },
+
+    // =========================================================================
+    // TIER 2: Authoritative Historical Wikimedia SVGs (svg_vector_extractor.py)
+    // =========================================================================
+    {
+      plate_id: "pagan_1200_svg",
+      acquisition_tier: "svg_vector",
+      year: 1200,
+      era: "1100..1200",
+      years_covered: [1100, 1200],
+      title: "Bagan (Pagan) Empire Administrative Mandala Zones under Sithu II c. 1200 (Royal Core Pagan-Kyaukse-Minbu-Prome, Direct Irrawaddy & Lower Burma Provinces, Outer Arakan/Shan/Mergui Tributary Marches)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Pagan_Empire_--_Sithu_II-es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/pagan_1200_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/pagan_1200_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/pagan_1200_svg/traced_pagan_1200_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (280 vector paths in layer 'territorios') delineating Bagan's three concentric administrative tiers (royal core taing/myo heartland, direct Irrawaddy/Lower Burma provinces, and outer Arakan/Shan/Tenasserim tributary belt) with crisp coastal geometry."
+    },
+    {
+      plate_id: "burma_1450_svg",
+      acquisition_tier: "svg_vector",
+      year: 1400,
+      era: "1400..1500",
+      years_covered: [1400, 1500],
+      title: "Post-Bagan Burma c. 1450 (Kingdom of Ava, Hanthawaddy Pegu, Kingdom of Arakan/Mrauk-U, Cis-Salween Shan States Mogaung-Mohnyin-Kale, Trans-Salween Shan States)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Burma_in_1450-es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/burma_1450_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/burma_1450_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1450_svg/traced_burma_1450_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (443 vector paths in layer 'territorios') delineating Ava, Hanthawaddy Pegu, Arakan (Mrauk-U), and Cis-Salween Shan states (replacing Ming spillover in northern Burma during 1400-1500)."
+    },
+    {
+      plate_id: "sea_1540_svg",
+      acquisition_tier: "svg_vector",
+      year: 1500,
+      era: "1500..1600",
+      years_covered: [1500, 1600],
+      title: "Mainland Southeast Asia c. 1540 (Lan Na, Lan Xang, Ayutthaya, Cambodia, Dai Viet, Champa)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Southeast_Asian_history_(around_1540)_es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/sea_1540_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/sea_1540_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1540_svg/traced_sea_1540_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (709 vector paths in layer 'territorios') delineating 16th-century Lan Na, Lan Xang, Ayutthaya, Post-Angkor Cambodia, Dai Viet, and Panduranga Champa along accurate mainland coastlines."
+    },
+    {
+      plate_id: "sea_1750_svg",
+      acquisition_tier: "svg_vector",
+      year: 1750,
+      era: "1700..1770",
+      years_covered: [1700, 1710, 1720, 1730, 1740, 1750, 1760, 1770],
+      title: "Mainland Southeast Asia c. 1750 (Lan Na, Ayutthaya, Kingdom of Luang Prabang, Muang Phuan/Xiangkhouang, Kingdom of Vientiane, Kingdom of Champasak, Cambodia, Dai Viet)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Southeast_Asian_history_(around_1750)_es.svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/sea_1750_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/sea_1750_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/sea_1750_svg/traced_sea_1750_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (673 vector paths in layers 'territorios' and 'fronteras') delineating the 18th-century Lao successor kingdoms (Luang Prabang, Muang Phuan, Vientiane, Champasak) alongside Lan Na, Ayutthaya, Cambodia, and Dai Viet."
+    },
+    {
+      plate_id: "mataram_agung_svg",
+      acquisition_tier: "svg_vector",
+      year: 1600,
+      era: "1600..1740",
+      years_covered: [1600, 1700, 1710, 1720, 1730, 1740],
+      title: "Sultanate of Mataram under Sultan Agung c. 1613-1645 (Banten, Dutch Batavia, Priangan & Cirebon, Mataram Negara Agung Core, Mancanegara & Pasisir/Surabaya/Madura, Blambangan, Bali)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Mataram_Sultanate_in_Sultan_Agung_Reign.svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/mataram_agung_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/mataram_agung_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/mataram_agung_svg/traced_mataram_agung_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (222 vector paths) delineating 17th-century Java and Bali divisions: Banten Sultanate, VOC Batavia, Priangan-Cirebon, Mataram Negara Agung heartland, Mancanegara/Pasisir/Madura, Blambangan, and Bali."
+    },
+    {
+      plate_id: "nguyen_1838_svg",
+      acquisition_tier: "svg_vector",
+      year: 1840,
+      era: "1830..1880",
+      years_covered: [1830, 1840, 1850, 1860, 1870, 1880],
+      title: "Nguyen Dynasty Dai Nam Administrative Divisions under Emperor Minh Mang (1838) — All 31 Tinh Provinces, Tran Tay Thanh (Cambodia), Muoi Hai Xu Thai & Nam Ban",
+      source_url: "https://commons.wikimedia.org/wiki/File:Nguyen_Dynasty,_administrative_divisions_map_(1838).svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/nguyen_1838_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/nguyen_1838_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/nguyen_1838_svg/traced_nguyen_1838_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (3,894 vector paths with named Bac Ky, Huu Ky, Truc Ky, Ta Ky, Nam Ky layers) depicting all 31 Minh Mang tinh provinces of Dai Nam plus Tran Tay Thanh (Cambodia), Muoi Hai Xu Thai, and Nam Ban."
+    },
+    {
+      plate_id: "phl_1880_svg",
+      acquisition_tier: "svg_vector",
+      year: 1880,
+      era: "1700..1890",
+      years_covered: [1700, 1710, 1720, 1730, 1740, 1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850, 1860, 1870, 1880, 1890],
+      title: "Spanish Captaincy General of the Philippines Administrative Divisions (1880) — All 48 Provincias, Distritos, and Comandancias",
+      source_url: "https://commons.wikimedia.org/wiki/File:Administrative_Divisions_of_the_Philippines_(1880).svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/phl_1880_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/phl_1880_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/phl_1880_svg/traced_phl_1880_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (152 vector paths) depicting all Spanish colonial Philippine provinces, politico-military districts, and comandancias (replacing the coarse 2-unit Luzon/Visayas placeholder in 1700-1860 and anchoring 1876/1887 Spanish censuses)."
+    },
+    {
+      plate_id: "siam_monthon_1915_svg",
+      acquisition_tier: "svg_vector",
+      year: 1920,
+      era: "1910..1930",
+      years_covered: [1910, 1920, 1930],
+      title: "Rattanakosin Siam Monthon Administrative Divisions (1915) — All 18 Monthons & Changwats",
+      source_url: "https://commons.wikimedia.org/wiki/File:Monthon_map_of_Thailand_(1915).svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/siam_monthon_1915_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/siam_monthon_1915_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_monthon_1915_svg/traced_siam_monthon_1915_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (1,500 vector paths in named layer 'TT_Provinces') depicting all 18 Siamese monthons and provincial divisions in 1915, replacing the coarse 4-region Siam macro-grouping across 1910-1930."
+    },
+    {
+      plate_id: "malaya_1922_svg",
+      acquisition_tier: "svg_vector",
+      year: 1920,
+      era: "1910..1940",
+      years_covered: [1910, 1920, 1930, 1940],
+      title: "British Malaya Political & Administrative Divisions c. 1922 (Straits Settlements incl. Dinding/Penang/Malacca/Singapore, Federated Malay States & Unfederated Malay States)",
+      source_url: "https://commons.wikimedia.org/wiki/File:British_Malaya_circa_1922_en.svg",
+      svg_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/malaya_1922_svg.svg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/malaya_1922_svg.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/malaya_1922_svg/traced_malaya_1922_svg.geojson",
+      tier_justification: "Tier 2 Wikimedia historical SVG (200 vector paths with named entity layers) delineating Straits Settlements (incl. Dinding pre-1935 retrocession to Perak), Federated Malay States, and Unfederated Malay States for 1910-1940."
+    },
+
+    // =========================================================================
+    // TIER 3: Harbinger v3.2 Raster-Traced Historical Atlas Plates (Last Resort)
+    // =========================================================================
+    {
+      plate_id: "daiviet_1085_ly",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1100,
+      era: "1000..1300",
+      years_covered: [1000, 1100, 1200, 1300],
+      title: "Ly Dynasty Dai Viet Provinces (Lo / Phu / Chau) c. 1085 (Thang Long/Ung Thien, Quoc Oai, Hoang Giang, Truong Yen, Thanh Hoa, Dien Chau, Nghe An, Bo Chinh, Dia Ly, Ma Linh, Hai Dong, Lang Son, Ha Bac, Phu Luong, Chau Phong, Muong Autonomous Region, Binh Nguyen, Vi Long, Quang Nguyen, Lam Tay, Thuong Nguyen)",
+      source_url: "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_%C4%91%E1%BB%93_Vi%E1%BB%87t_Nam_th%E1%BB%9Di_L%C3%BD_n%C4%83m_1085.png",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/daiviet_1085_ly.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/daiviet_1085_ly/traced_daiviet_1085_ly.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (only monolithic Dai Co Viet / Dai Viet outer polygons exist for 1000-1300) and Tier 2 Wikimedia SVGs (Map-of-southeast-asia 1000-1100 CE-es.svg and VietnamChampa-fr.svg lack internal lo/phu/chau borders); Harbinger v3.2 Pathway 2 dashed-border tracing required on the 2000x2281 Ly Dynasty 1085 provincial plate."
+    },
+    {
+      plate_id: "majapahit_admin_java",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1400,
+      era: "1300..1500",
+      years_covered: [1300, 1400, 1500],
+      title: "Majapahit Empire Negara Agung & Mancanegara Principalities on Java (Manukan, Paguhan, Mataram, Kembang, Kalingga, Pajang, Lasem, Padanalas, Matahun, Kabalan, Tuban, Kertabhumi, Kahuripan, Daha, Keling, Wengker, Lodaya, Singhapura, Tumapel, Pamotan)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Administratif_Majapahit_Kingdom_id.png",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/majapahit_admin_java.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/majapahit_admin_java/traced_majapahit_admin_java.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (0 Majapahit internal administrative relations) and Tier 2 Wikimedia SVGs (Majapahit Empire.svg only depicts macro sphere of influence without Java Negara Agung/Mancanegara borders, and Majapahit Core-sr.svg returned missing on Commons); Harbinger v3.2 tracing required on Administratif_Majapahit_Kingdom_id.png."
+    },
+    {
+      plate_id: "ayutthaya_1468_huamueang",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1500,
+      era: "1400..1760",
+      years_covered: [1400, 1500, 1600, 1700, 1710, 1720, 1730, 1740, 1750, 1760],
+      title: "Ayutthaya Kingdom Huamueang Administrative Divisions (1468 King Borommatrailokkanat Reform — Royal Core, Inner/Outer Huamueang & Peninsular Tributaries)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Administrative_Division_of_Ayutthaya_Kingdom_in_1468.jpg",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/ayutthaya_1468_huamueang.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/ayutthaya_1468_huamueang/traced_ayutthaya_1468_huamueang.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (only outer Ayutthaya Kingdom + Mueang Phitsanulok exist before 1713) and Tier 2 Wikimedia SVGs (Map-of-southeast-asia 1400 CE-es.svg and Southeast Asian history 1540/1750 SVGs treat Ayutthaya as a single monolithic polygon without internal huamueang); Harbinger v3.2 Pathway 2 dotted-border tracing required on the unlabelled 1468 Ayutthaya administrative plate."
+    },
+    {
+      plate_id: "central_java_1757_giyanti",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1760,
+      era: "1750..1810",
+      years_covered: [1750, 1760, 1770, 1780, 1790, 1800, 1810],
+      title: "Mataram Java Partition following the 1755 Treaty of Giyanti & 1757 Treaty of Salatiga (Negara Agung, Surakarta Sunanate, Yogyakarta Sultanate, Mangkunagaran, VOC Pasisir)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Central_Java_1757_after_Treaty_of_Giyanti.png",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/central_java_1757_giyanti.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/central_java_1757_giyanti/traced_central_java_1757_giyanti.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (omits the Surakarta/Yogyakarta/Mangkunagaran mancanegara checkerboard after Giyanti) and Tier 2 Wikimedia SVGs (no SVG exists for the 1755-1757 Treaty of Giyanti partition of Mataram); Harbinger v3.2 tracing required on Central_Java_1757_after_Treaty_of_Giyanti.png."
+    },
+    {
+      plate_id: "siam_1900_monthon",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1900,
+      era: "1890..1900",
+      years_covered: [1890, 1900],
+      title: "Rattanakosin Siam Monthons in 1900 (Pre-1904/1907/1909 Borders incl. Monthon Burapha/Battambang-Siem Reap, Monthon Isan/Champasak, Monthon Chaiyaburi, Monthon Saiburi/Kedah-Perlis, Monthon Pattani/Kelantan-Terengganu)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Map_of_Siam_in_1900.png",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/siam_1900_monthon.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/siam_1900_monthon/traced_siam_1900_monthon.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (lacks Siam monthon boundaries) and Tier 2 Wikimedia SVGs (Monthon map of Thailand (1915).svg postdates the 1904/1907/1909 cessions of Burapha, Chaiyaburi, Champasak, and Northern Malay states); Harbinger v3.2 tracing required on Map_of_Siam_in_1900.png for 1890-1900."
+    },
+    {
+      plate_id: "burma_1931_shan_districts",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      year: 1930,
+      era: "1600..1940",
+      years_covered: [1600, 1700, 1710, 1720, 1730, 1740, 1750, 1760, 1770, 1780, 1790, 1800, 1810, 1820, 1830, 1840, 1850, 1860, 1870, 1880, 1890, 1900, 1910, 1920, 1930, 1940],
+      title: "Burma Province Districts & All 33 Federated Shan / Karenni Sawbwa States (Mongmit, Tawngpeng, North/South Hsenwi, Hsipaw, Wa/Manglon, Lawksawk, Yawnghwe, Kengtung, Mongnai, Mawkmai, Mongpan, Mongpai, Myelat, Karenni + 37 British Burma Districts)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Burma_Province_1931_UNLABELLED.png",
+      image_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/raw_sources/plates/burma_1931_shan_districts.png",
+      geojson_path: "histmap/1.data_raw/population_regional/MANDALA/_shared/subadmin/georef/burma_1931_shan_districts/traced_burma_1931_shan_districts.geojson",
+      tier_justification: "Checked Tier 1 OpenHistoricalMap (omits British Burma 1931 districts and individual Shan sawbwa principalities) and Tier 2 Wikimedia SVGs (Burma in 1450-es.svg groups all Shan states into two macro-blocs and no SVG maps the 33 Shan/Karenni sawbwa states or 1931 districts); Harbinger v3.2 tracing required on the clean unlabelled 1931 Burma Province plate."
+    }
+  ]
+}

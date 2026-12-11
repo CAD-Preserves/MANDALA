@@ -1,0 +1,31 @@
+{
+  "domain": "sites_mandala_southeast_asia",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T10:16:23Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_mandala_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Pre-rebuild Stage-E 4-panel Velkscala sheet (mtime 2026-11-22) showing 2000BC (Sum=3,6M), 1000AD (Sum=17,4M), 1600AD (Sum=28,1M), and 1950AD (Sum=173,3M). River valleys (Irrawaddy, Chao Phraya, Mekong, Red River) and Java stand out cleanly, while legacy Borneo (111-117E, 0-3N) and Cambodia zero-pinholes await Stage-E re-render on the 2026-12-05 substrata."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "4-panel mid-period audit (2026-12-05): Panel (A) maps n=1517 catchments with >100-site clusters across Thailand/Cambodia/Vietnam vs sparse Borneo/Maluku; Panel (B) 06_chenla_srivijaya_sailendra_mataram.png aligns crisply with Irrawaddy, Chao Phraya, Mekong, Red River, Sumatra, and Java with Borneo pinholes resolved; Panel (C) popc_1000.png; Panel (D) clean gradient sharpness free of interior Borneo hole spikes or Voronoi blobs."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "4-panel late-period audit (2026-12-05): Panel (A) plots n=1517 catchment centroids including the 300km halo into Yunnan/Guangxi; Panel (B) 09_sultanates_toungoo_le_nguyen_iberian.png highlights Irrawaddy, Chao Phraya, Mekong, Red River, Java Pasisir, Malacca Strait, and Luzon/Visayas with Borneo pinholes resolved; Panel (C) displays popc_900.png (lexicographic sort); Panel (D) shows crisp coastal/fluvial gradients with zero modern border cliffs."
+    }
+  ]
+}
