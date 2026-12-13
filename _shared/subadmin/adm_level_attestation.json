@@ -1,7 +1,7 @@
 {
   "schema_version": "4.0_adm123_attestation",
   "region": "MANDALA",
-  "updated_at_utc": "2026-12-07T04:05:04Z",
+  "updated_at_utc": "2026-12-12T14:58:34Z",
   "entries": [
     {
       "year_start": -10000,
@@ -48,5 +48,6 @@
       "status": "independence_and_modern_national_statistical_systems",
       "notes": "Full ADM1/ADM2/ADM3 across Thailand (Amphoe 1945+, Tambon 1960+), Philippines (Municipalities/Cities ADM2 1946-1972 -> ADM3 1972+), Myanmar (330 Townships: Burma Proper 1948+, Shan/Kayah/Kachin 1959+, Naypyidaw 2006+), Cambodia (Srok 1953+, Khum), Laos (Muang 1953+), Vietnam (Huyen ADM3 1954-1976 -> ADM2 1976+; Xa/Phuong ADM3 1976+), Indonesia (Kecamatan, excl. West New Guinea which belongs to AUSTRAL), Malaysia (Mukim), Timor-Leste (Suco). Laos (Ban), Brunei (Kampong), and Singapore Planning Areas terminate at ADM2 due to unavailable/unattested polygonal ADM3."
     }
-  ]
+  ],
+  "viscount_remediation_note": "Remediated 2026-12-12: purged Volkstelling 1930 flat-holds on 1920/1940, Burma disaggregated Shan/Karenni/Myitkyina ratio scalings, Siam 1919-1929/1937/NSO/DOPA/GeoNames/HDX flat-holds, Spanish Philippines 1860-1870 back-holds, Vietnam 1976-1988 1.0325 backcasts, and Cambodia 2020-2026 1.0220 uniform projections; restored primary ADM1-ADM3 censuses across all 11 MANDALA countries."
 }
